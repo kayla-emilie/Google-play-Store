@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Play Store</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="play-logo">Google Play</span>
+                </div>
+                <nav class="nav-menu">
+                    <a href="#" class="nav-link active">Games</a>
+                    <a href="#" class="nav-link">Apps</a>
+                    <a href="#" class="nav-link">Movies</a>
+                    <a href="#" class="nav-link">Books</a>
+                </nav>
+                <div class="header-actions">
+                    <div class="search-box">
+                        <input type="text" placeholder="Search" id="searchInput">
+                        <i class="material-icons">search</i>
+                    </div>
+                    <button class="settings-btn">
+                        <i class="material-icons">settings</i>
+                    </button>
+                    <div class="user-avatar">
+                        <i class="material-icons">account_circle</i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Categories Section -->
+            <section class="categories">
+                <div class="category-scroll">
+                    <div class="category-item active">
+                        <i class="material-icons">games</i>
+                        <span>Games</span>
+                    </div>
+                    <div class="category-item">
+                        <i class="material-icons">apps</i>
+                        <span>Apps</span>
+                    </div>
+                    <div class="category-item">
+                        <i class="material-icons">movie</i>
+                        <span>Movies</span>
+                    </div>
+                    <div class="category-item">
+                        <i class="material-icons">book</i>
+                        <span>Books</span>
+                    </div>
+                    <div class="category-item">
+                        <i class="material-icons">music_note</i>
+                        <span>Music</span>
+                    </div>
+                    <div class="category-item">
+                        <i class="material-icons">new_releases</i>
+                        <span>New</span>
+                    </div>
+                    <div class="category-item">
+                        <i class="material-icons">trending_up</i>
+                        <span>Trending</span>
+                    </div>
+                    <div class="category-item">
+                        <i class="material-icons">star</i>
+                        <span>Top Charts</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Featured Banner -->
+            <section class="featured-banner">
+                <div class="banner-content">
+                    <h2>Discover Your Next Favorite App</h2>
+                    <p>Explore millions of apps and games</p>
+                </div>
+            </section>
+
+            <!-- Apps Grid -->
+            <section class="apps-section">
+                <div class="section-header">
+                    <h3>Recommended for you</h3>
+                    <a href="#" class="see-more">See more</a>
+                </div>
+                <div class="apps-grid" id="appsGrid">
+                    <!-- Apps will be dynamically loaded here -->
+                </div>
+            </section>
+
+            <!-- Categories Grid -->
+            <section class="categories-section">
+                <div class="section-header">
+                    <h3>Categories</h3>
+                </div>
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="material-icons">social</i>
+                        </div>
+                        <span>Social</span>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="material-icons">photo_camera</i>
+                        </div>
+                        <span>Photography</span>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="material-icons">shopping_cart</i>
+                        </div>
+                        <span>Shopping</span>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="material-icons">directions_car</i>
+                        </div>
+                        <span>Maps & Navigation</span>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="material-icons">sports_esports</i>
+                        </div>
+                        <span>Gaming</span>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="material-icons">music_note</i>
+                        </div>
+                        <span>Music & Audio</span>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="material-icons">fitness_center</i>
+                        </div>
+                        <span>Health & Fitness</span>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="material-icons">school</i>
+                        </div>
+                        <span>Education</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Editor's Choice -->
+            <section class="editors-choice">
+                <div class="section-header">
+                    <h3>Editor's Choice</h3>
+                    <a href="#" class="see-more">See more</a>
+                </div>
+                <div class="editors-grid" id="editorsGrid">
+                    <!-- Editor's choice apps will be loaded here -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Google Play</h4>
+                    <ul>
+                        <li><a href="#">Games</a></li>
+                        <li><a href="#">Apps</a></li>
+                        <li><a href="#">Movies</a></li>
+                        <li><a href="#">Books</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Developers</h4>
+                    <ul>
+                        <li><a href="#">Google Play Console</a></li>
+                        <li><a href="#">Android Developers</a></li>
+                        <li><a href="#">Google Play Partner</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Report a problem</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Google Play Store Clone. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Details - Google Play Store</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="play-logo">Google Play</span>
+                </div>
+                <nav class="nav-menu">
+                    <a href="index.html" class="nav-link">Games</a>
+                    <a href="index.html" class="nav-link">Apps</a>
+                    <a href="index.html" class="nav-link">Movies</a>
+                    <a href="index.html" class="nav-link">Books</a>
+                </nav>
+                <div class="header-actions">
+                    <div class="search-box">
+                        <input type="text" placeholder="Search" id="searchInput">
+                        <i class="material-icons">search</i>
+                    </div>
+                    <button class="settings-btn">
+                        <i class="material-icons">settings</i>
+                    </button>
+                    <div class="user-avatar">
+                        <i class="material-icons">account_circle</i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- App Detail Content -->
+    <main class="app-detail-main">
+        <div class="container">
+            <div class="app-detail-container">
+                <!-- App Header Section -->
+                <section class="app-header-section">
+                    <div class="app-header-content">
+                        <div class="app-main-info">
+                            <div class="app-icon-large" id="appIconLarge">
+                                <!-- App icon will be loaded here -->
+                            </div>
+                            <div class="app-details">
+                                <h1 class="app-title" id="appTitle">App Name</h1>
+                                <div class="app-meta">
+                                    <span class="app-developer" id="appDeveloper">Developer</span>
+                                    <span class="app-category" id="appCategory">Category</span>
+                                </div>
+                                <div class="app-rating-large">
+                                    <div class="rating-display">
+                                        <span class="rating-stars">★</span>
+                                        <span class="rating-number" id="ratingNumber">4.5</span>
+                                        <span class="rating-count" id="ratingCount">(1,234)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="app-actions">
+                            <button class="install-btn" id="installBtn" onclick="handleInstall()">
+                                <i class="material-icons">download</i>
+                                <span id="installBtnText">Install</span>
+                            </button>
+                            <button class="share-btn">
+                                <i class="material-icons">share</i>
+                            </button>
+                            <button class="favorite-btn">
+                                <i class="material-icons">favorite_border</i>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- App Screenshots -->
+                <section class="app-screenshots">
+                    <div class="screenshots-container" id="screenshotsContainer">
+                        <!-- Screenshots will be loaded here -->
+                    </div>
+                </section>
+
+                <!-- App Description -->
+                <section class="app-description-section">
+                    <h3>About this app</h3>
+                    <div class="app-description" id="appDescription">
+                        <!-- Description will be loaded here -->
+                    </div>
+                </section>
+
+                <!-- App Information -->
+                <section class="app-info-section">
+                    <h3>Information</h3>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <span class="info-label">Size</span>
+                            <span class="info-value" id="appSize">15MB</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Downloads</span>
+                            <span class="info-value" id="appDownloads">10,000+</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Price</span>
+                            <span class="info-value" id="appPrice">Free</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Category</span>
+                            <span class="info-value" id="appCategoryInfo">Shopping</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Reviews Section -->
+                <section class="reviews-section">
+                    <div class="reviews-header">
+                        <h3>Reviews</h3>
+                        <button class="write-review-btn">Write a review</button>
+                    </div>
+                    <div class="reviews-summary">
+                        <div class="rating-overview">
+                            <div class="rating-big" id="ratingBig">4.5</div>
+                            <div class="rating-stars-large">
+                                <span class="rating-stars">★★★★★</span>
+                            </div>
+                            <div class="rating-count-large" id="ratingCountLarge">1,234 reviews</div>
+                        </div>
+                        <div class="rating-bars">
+                            <div class="rating-bar-item">
+                                <span class="rating-label">5</span>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 70%"></div>
+                                </div>
+                            </div>
+                            <div class="rating-bar-item">
+                                <span class="rating-label">4</span>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 20%"></div>
+                                </div>
+                            </div>
+                            <div class="rating-bar-item">
+                                <span class="rating-label">3</span>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 7%"></div>
+                                </div>
+                            </div>
+                            <div class="rating-bar-item">
+                                <span class="rating-label">2</span>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 2%"></div>
+                                </div>
+                            </div>
+                            <div class="rating-bar-item">
+                                <span class="rating-label">1</span>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 1%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reviews-list" id="reviewsList">
+                        <!-- Sample reviews -->
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <div class="reviewer-avatar">A</div>
+                                    <div class="reviewer-details">
+                                        <div class="reviewer-name">Alex Johnson</div>
+                                        <div class="review-date">2 days ago</div>
+                                    </div>
+                                </div>
+                                <div class="review-rating">
+                                    <span class="rating-stars">★★★★★</span>
+                                </div>
+                            </div>
+                            <div class="review-content">
+                                Great app! Very user-friendly and has all the features I need. Highly recommend it to anyone looking for a quality solution.
+                            </div>
+                        </div>
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <div class="reviewer-avatar">S</div>
+                                    <div class="reviewer-details">
+                                        <div class="reviewer-name">Sarah Miller</div>
+                                        <div class="review-date">1 week ago</div>
+                                    </div>
+                                </div>
+                                <div class="review-rating">
+                                    <span class="rating-stars">★★★★☆</span>
+                                </div>
+                            </div>
+                            <div class="review-content">
+                                Good app overall. Works well and has a nice interface. Could use a few more features but it's solid for what it does.
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Similar Apps -->
+                <section class="similar-apps-section">
+                    <h3>Similar apps</h3>
+                    <div class="similar-apps-grid" id="similarAppsGrid">
+                        <!-- Similar apps will be loaded here -->
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Google Play</h4>
+                    <ul>
+                        <li><a href="index.html">Games</a></li>
+                        <li><a href="index.html">Apps</a></li>
+                        <li><a href="index.html">Movies</a></li>
+                        <li><a href="index.html">Books</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Developers</h4>
+                    <ul>
+                        <li><a href="#">Google Play Console</a></li>
+                        <li><a href="#">Android Developers</a></li>
+                        <li><a href="#">Google Play Partner</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Report a problem</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Google Play Store Clone. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app-detail.js"></script>
+</body>
+</html>
